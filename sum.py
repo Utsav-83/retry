@@ -6,3 +6,7 @@ diff = a - b
 print("Difference:", diff)
 prod = a * b
 print("Product:", prod)
+div = a / b
+print("Division:", div)
+mod = a % b
+print("Modulus:", mod)
